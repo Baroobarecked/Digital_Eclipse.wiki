@@ -1,0 +1,3 @@
+The initial design of the project was to create a simple UI that users can interact with. The experience would model that of playing a record in real life.
+![home page](https://bl3302files.storage.live.com/y4mQVWfXRfia1cS-KgYsbMhTUDbHZ-zH1HYi4gOdJj1vzccOpu4anL2THIKxscKqy6FQYHOCc6cMSIwV1yhnCPgf99dA4uRLFsR0XEZsUm8viuxmw-k82XKBix7vmNJgNCseDMv0fJUBqc1tOydzc8Ki5Zf2h8c4o__uXqlB6EipVmbNzd3v74MBn8f7xDg0kM-?width=1078&height=1418&cropmode=none)
+![community pages](https://bl3302files.storage.live.com/y4mQ4Xt2NciNHLZjK4OBunYfKKR3SxWWnMyo2S2IzWWhCz9rU4HA5On2Cr3to_YuE5f4mejz2Eidg8ozVLQFuFekpiLRZa9DVGw5MkOD6ucn4pznSxG-zh-AyVYNW1mRSYQKiDCj8ZlOV1fM95Jvd2w4VTZ5v5OSVbo3LosCEiRgbw_KBX_70d-GdozoX6p5hbm?width=1078&height=1418&cropmode=none)
